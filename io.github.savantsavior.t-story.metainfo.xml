@@ -117,6 +117,19 @@
     </screenshots>
 
     <releases>
+        <release version="1.1.1" date="2026-11-28">
+            <description>
+                <p>T-Story 110% Retail 1.1.1 Final update!</p>
+                <ul>
+                    <li>Rewritten CPU player A.I. using the four-heuristic evaluation</li>
+                    <li>New story artwork and refreshed interface graphics</li>
+                    <li>Improved sprite layering for cleaner screen transitions</li>
+                    <li>Existing save data is now migrated automatically</li>
+                    <li>Rebalanced difficulty level targets and audio volume defaults</li>
+                    <li>Built with Godot Engine 4.7.2</li>
+                </ul>
+            </description>
+        </release>
         <release version="4.0.0" date="2025-11-20">
             <description>
                 <p>Major release featuring Flatpak packaging for Linux distribution!</p>
