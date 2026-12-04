@@ -18,7 +18,7 @@
 # "LogicCore.gd"
 extends Node2D
 
-var Version = "Retail 1.1.1 Final"
+var Version = "Retail 5.0.0 Final"
 
 const EasyMode				= 0
 const NormalMode			= 1

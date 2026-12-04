@@ -1,4 +1,4 @@
-# Copyright 2026 Team: "BetaMax Heroes"
+# Copyright 2027 Team: "BetaMax Heroes"
 # 
 # Permission is hereby granted, free of charge, to any person obtaining a copy of this software
 # and associated documentation files (the "Software"), to deal in the Software without restriction,
@@ -29,13 +29,13 @@
 #                                        \/           TM       \/           T U R B O   \/\/
 #                                        "T-Story 110%"
 #                                 @>-/---------- ---------\-<@
-#                                      Retail 1.1.1 Final
+#                                      Retail 5.0.0 Final
 #
 #                                  Valve's Steam Game Client
 #                                   Linux Flatpak On Flathub
 #                         HTML5 Enabled Desktop/Laptop Internet Browsers
 #
-#                           (C)opyright 2026 - Team: "BetaMax Heroes"
+#                           (C)opyright 2027 - Team: "BetaMax Heroes"
 # ------------------------------------------------------------------------------------------------
 extends Node2D
 
