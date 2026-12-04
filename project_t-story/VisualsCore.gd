@@ -1,4 +1,4 @@
-# Copyright 2026 Team: "BetaMax Heroes"
+# Copyright 2027 Team: "BetaMax Heroes"
 # 
 # Permission is hereby granted, free of charge, to any person obtaining a copy of this software
 # and associated documentation files (the "Software"), to deal in the Software without restriction,
@@ -619,7 +619,7 @@ func LoadAboutScreenTexts():
 
 	AddAboutScreenText(LogicCore.Version, 1.0)
 
-	AddAboutScreenText("Copyright 2026 By:", 1.0)
+	AddAboutScreenText("Copyright 2027 By:", 1.0)
 	AddAboutScreenText("Team: ''BetaMax Heroes''", 1.0)
 
 	AddAboutScreenText("Original Concept By:", 0.0)

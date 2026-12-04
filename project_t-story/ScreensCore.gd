@@ -1,4 +1,4 @@
-# Copyright 2026 Team: "BetaMax Heroes"
+# Copyright 2027 Team: "BetaMax Heroes"
 # 
 # Permission is hereby granted, free of charge, to any person obtaining a copy of this software
 # and associated documentation files (the "Software"), to deal in the Software without restriction,
@@ -1412,55 +1412,55 @@ func DisplayMusicTestScreen():
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "Suno.com A.I. Music", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 1:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 1", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''Spirit''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "Alexander Nakarada", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 2:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 2", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''You're Welcome[Instrumental]''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "RYYZN", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 3:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 3", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''Voyage''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "LEMMiNO", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 4:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 4", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''Deja Vu''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "RYYZN", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 5:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 5", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''Dragon Slayer''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "Makai Symphony", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 6:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 6", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''Eyes_and_See''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "PEOPLE OF THE PARALLEL", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 7:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 7", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''My Heart Blows Up [Explosions]''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "ANTON LEUBA", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 8:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 8", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''Absolution''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "Scott Buckley", 0, 475+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 		elif AudioCore.MusicCurrentlyPlaying == 9:
-			VisualsCore.DrawSprite(179+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
+			VisualsCore.DrawSprite(140+AudioCore.MusicCurrentlyPlaying, VisualsCore.ScreenWidth/2.0, 175+65, 5, 0.45, 0.45, 0, 1.0, 1.0, 1.0, 1.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "BGM: In Game Level 9", 0, (VisualsCore.ScreenHeight/4.0)+offset, 4, 1, 0, 25, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "''Warrior''", 0, 360+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
 			VisualsCore.DrawText(VisualsCore.TextCurrentIndex, "By:", 0, 420+textOffset, 4, 1, 0, 35, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0)
@@ -1809,8 +1809,8 @@ func DisplayPlayingGameScreen():
 
 		VisualsCore.DrawSprite(131, VisualsCore.ScreenWidth/2.0, (VisualsCore.ScreenHeight/2.0), 3, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 0.5)
 
-		VisualsCore.DrawSprite(132, (VisualsCore.ScreenWidth/2.0)-130, (VisualsCore.ScreenHeight/2.0)+25, 6, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0)
-		VisualsCore.DrawSprite(134, (VisualsCore.ScreenWidth/2.0)+130, (VisualsCore.ScreenHeight/2.0)+25, 6, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0)
+		VisualsCore.DrawSprite(132, (VisualsCore.ScreenWidth/2.0)-130, (VisualsCore.ScreenHeight/2.0)+25, 8, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0)
+		VisualsCore.DrawSprite(134, (VisualsCore.ScreenWidth/2.0)+130, (VisualsCore.ScreenHeight/2.0)+25, 8, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 1.0)
 
 		VisualsCore.DrawSprite(135, (VisualsCore.ScreenWidth/2.0)-9999, (VisualsCore.ScreenHeight/2.0)-9999, 100, 1.0, 1.0, 0, 1.0, 1.0, 1.0, 0.75)
 
@@ -1973,7 +1973,7 @@ func DisplayPlayingGameScreen():
 						adjustedBox-=30
 						startBoxIndex = 10000 + ( (adjustedBox-1)*1000 )
 
-						RenderingServer.canvas_item_set_z_index(VisualsCore.Sprites.ci_rid[startBoxIndex+VisualsCore.PlayfieldSpriteCurrentIndex[adjustedBox]], 5)
+						RenderingServer.canvas_item_set_z_index(VisualsCore.Sprites.ci_rid[startBoxIndex+VisualsCore.PlayfieldSpriteCurrentIndex[adjustedBox]], 7)
 						RenderingServer.canvas_item_set_transform(VisualsCore.Sprites.ci_rid[startBoxIndex+VisualsCore.PlayfieldSpriteCurrentIndex[adjustedBox]], Transform2D().translated(Vector2(screenX-(boxSizeHalf), screenY-(boxSizeHalf))))
 						VisualsCore.PlayfieldSpriteCurrentIndex[adjustedBox]+=1
 					elif (LogicCore.PlayfieldNew[p][x][y] > 99998): # Flashing White Completed Line(s)
@@ -2084,9 +2084,9 @@ func DisplayPlayingGameScreen():
 			elif (plr == 2):  scnX = 260
 			if (LogicCore.ThereIsDanger[plr] == true && LogicCore.PlayerStatus[plr] != LogicCore.GameOver):
 				if (LogicCore.DangerVoiceTimer < 80):
-					VisualsCore.DrawText(LogicCore.GameOverTextIndex[plr], "DANGER!", scnX, 330, 6, 1, 1, 14, 1.0, 1.0, 0, 1.0, 0.3, 0.3, 1.0, 0.0, 0.0, 0.0)
+					VisualsCore.DrawText(LogicCore.GameOverTextIndex[plr], "DANGER!", scnX, 330, 9, 1, 1, 14, 1.0, 1.0, 0, 1.0, 0.3, 0.3, 1.0, 0.0, 0.0, 0.0)
 				else:
-					VisualsCore.DrawText(LogicCore.GameOverTextIndex[plr], "DANGER!", scnX, 330-999999, 6, 1, 1, 14, 1.0, 1.0, 0, 1.0, 0.3, 0.3, 1.0, 0.0, 0.0, 0.0)
+					VisualsCore.DrawText(LogicCore.GameOverTextIndex[plr], "DANGER!", scnX, 330-999999, 9, 1, 1, 14, 1.0, 1.0, 0, 1.0, 0.3, 0.3, 1.0, 0.0, 0.0, 0.0)
 
 		if (InterfaceCore.ThisIconWasPressed(0) == true):
 			PlayingExited = true
