@@ -91,32 +91,44 @@
 
     <screenshots>
         <screenshot type="default">
-            <image>https://raw.githubusercontent.com/savantsavior/t-story/d68004ae46fe8b6b9a80e0b1b211f40083f267df/Flatpak_Info/1-TS-Playing.png</image>
+            <image>https://raw.githubusercontent.com/savantsavior/t-story/7572cf1535ba0d2a90a38000a373981e2b26bc5b/Flatpak_Info/1-TS-Playing.png</image>
             <caption>Fast-paced tetris-style gameplay with multiple modes</caption>
         </screenshot>
         <screenshot>
-            <image>https://raw.githubusercontent.com/savantsavior/t-story/d68004ae46fe8b6b9a80e0b1b211f40083f267df/Flatpak_Info/2-TS-Title.png</image>
+            <image>https://raw.githubusercontent.com/savantsavior/t-story/7572cf1535ba0d2a90a38000a373981e2b26bc5b/Flatpak_Info/2-TS-Title.png</image>
             <caption>Title screen with vibrant arcade aesthetics</caption>
         </screenshot>
         <screenshot>
-            <image>https://raw.githubusercontent.com/savantsavior/t-story/d68004ae46fe8b6b9a80e0b1b211f40083f267df/Flatpak_Info/3-TS-Story.png</image>
+            <image>https://raw.githubusercontent.com/savantsavior/t-story/7572cf1535ba0d2a90a38000a373981e2b26bc5b/Flatpak_Info/3-TS-Story.png</image>
             <caption>Story cutscenes progress after each cleared level</caption>
         </screenshot>
         <screenshot>
-            <image>https://raw.githubusercontent.com/savantsavior/t-story/d68004ae46fe8b6b9a80e0b1b211f40083f267df/Flatpak_Info/4-TS-Options.png</image>
+            <image>https://raw.githubusercontent.com/savantsavior/t-story/7572cf1535ba0d2a90a38000a373981e2b26bc5b/Flatpak_Info/4-TS-Options.png</image>
             <caption>Options for music volume, difficulty, and screen modes</caption>
         </screenshot>
         <screenshot>
-            <image>https://raw.githubusercontent.com/savantsavior/t-story/d68004ae46fe8b6b9a80e0b1b211f40083f267df/Flatpak_Info/5-TS-High_Scores.png</image>
+            <image>https://raw.githubusercontent.com/savantsavior/t-story/7572cf1535ba0d2a90a38000a373981e2b26bc5b/Flatpak_Info/5-TS-High_Scores.png</image>
             <caption>High score tables for every difficulty mode</caption>
         </screenshot>
         <screenshot>
-            <image>https://raw.githubusercontent.com/savantsavior/t-story/d68004ae46fe8b6b9a80e0b1b211f40083f267df/Flatpak_Info/6-TS-Game_Controllers.png</image>
+            <image>https://raw.githubusercontent.com/savantsavior/t-story/7572cf1535ba0d2a90a38000a373981e2b26bc5b/Flatpak_Info/6-TS-Game_Controllers.png</image>
             <caption>Local multiplayer with keyboard, mouse, and game controllers</caption>
         </screenshot>
     </screenshots>
 
     <releases>
+        <release version="5.0.0" date="2026-12-05">
+            <description>
+                <p>T-Story 110% Retail 5.0.0 Final update!</p>
+                <ul>
+                    <li>Fixed the Music Test screen crashing when browsing tracks</li>
+                    <li>Corrected the copyright year across the game and license screens</li>
+                    <li>Refined in-game layering for dividers, warnings, and playfield pieces</li>
+                    <li>Music returns to the title theme when leaving the Music Test screen</li>
+                    <li>Built with Godot Engine 4.7.2</li>
+                </ul>
+            </description>
+        </release>
         <release version="1.1.1" date="2026-11-28">
             <description>
                 <p>T-Story 110% Retail 1.1.1 Final update!</p>
