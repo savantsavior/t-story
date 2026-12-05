@@ -1,4 +1,4 @@
-# Copyright 2026 Team: "BetaMax Heroes"
+# Copyright 2027 Team: "BetaMax Heroes"
 # 
 # Permission is hereby granted, free of charge, to any person obtaining a copy of this software
 # and associated documentation files (the "Software"), to deal in the Software without restriction,
@@ -329,7 +329,7 @@ func _input(event):
 				ScreensCore.ScreenToDisplayNext = ScreensCore.TitleScreen
 				ScreensCore.ScreenFadeStatus = ScreensCore.FadingToBlack
 				AudioCore.PlayEffect(1, 1)
-				AudioCore.PlayMusic(0, true)
+				if (AudioCore.MusicCurrentlyPlaying > 0 || ScreensCore.ScreenToDisplay == ScreensCore.GodotScreen):  AudioCore.PlayMusic(0, true)
 		elif event.keycode == KEY_SPACE and event.pressed:
 			KeyboardSpacebarPressed = true
 			KeyTypedOnKeyboard = "_"

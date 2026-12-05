@@ -7,3 +7,4 @@ project_t-story/.godot/
 
 # Godot export binaries & packages
 *.pck
+EXEs/
